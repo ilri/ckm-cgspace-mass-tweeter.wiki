@@ -15,7 +15,7 @@ CGSpace Mass Tweeter is a tool to mass-tweet [CGSpace](https://cgspace.cgiar.org
 
 ## Technology Stack
 The application is built using [Meteor: The JavaScript App Platform](https://www.meteor.com/).
-[![Meteor Stack](images/meteor_stack.png)](images/meteor_stack.png)
+[[images/meteor_stack.png|alt=Meteor Stack]]
 *Fig. 2: The Meteor Stack*
 
 To know more about the development process, the structure of the app please see the [Development Sections](Development).
