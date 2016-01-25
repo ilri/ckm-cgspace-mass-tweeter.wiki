@@ -31,9 +31,9 @@ Once you have Meteor installed, the next most important software to install is y
 ## Packages
 Meteor's packaging system allows the seamless addition of extra functionality to the already rich application building platform. The following list of packages have been used in building the system.
 
-* [accounts-base]((https://atmospherejs.com/meteor/accounts-base): Meteor's user account system.
-* [accounts-twitter]((https://atmospherejs.com/meteor/accounts-twitter): A login service for Twitter.
-* [chrismbeckett:toastr]((https://atmospherejs.com/chrismbeckett/toastr): Gnome/Growl type non-blocking notifications.
+* [accounts-base](https://atmospherejs.com/meteor/accounts-base): Meteor's user account system.
+* [accounts-twitter](https://atmospherejs.com/meteor/accounts-twitter): A login service for Twitter.
+* [chrismbeckett:toastr](https://atmospherejs.com/chrismbeckett/toastr): Gnome/Growl type non-blocking notifications.
 * [fezvrasta:bootstrap-material-design](https://atmospherejs.com/fezvrasta:bootstrap-material-design): Bootstrap theme implementing Google's Material (Paper) Design.
 * [less](https://atmospherejs.com/): A compiler build plugin for the Meteor build tool. It handles the compilation of `*.less` files to CSS.
 * [fortawesome:fontawesome](https://atmospherejs.com/fontawesome/fontawesome): Scalable vector icons, customizable via CSS, Retina friendly.
@@ -41,9 +41,9 @@ Meteor's packaging system allows the seamless addition of extra functionality to
 * [http](https://atmospherejs.com/): Make HTTP calls to remote servers from Meteor.
 * [aldeed:http](https://atmospherejs.com/): Improves the core HTTP package.
 * [useraccounts:materialize](https://atmospherejs.com/): Accounts Templates styled for Materialize CSS.
-* [momentjs:moment]((https://atmospherejs.com/momentjs/moment): Parse, validate, manipulate and display dates.
-* [reactive-var]((https://atmospherejs.com/meteor/reactive-var): A general purpose reactive datatype for use with tracker.
-* [lablancas:twitter]((https://atmospherejs.com/lablancas/twitter): Twitter API client library for server-side meteor.
+* [momentjs:moment](https://atmospherejs.com/momentjs/moment): Parse, validate, manipulate and display dates.
+* [reactive-var](https://atmospherejs.com/meteor/reactive-var): A general purpose reactive datatype for use with tracker.
+* [lablancas:twitter](https://atmospherejs.com/lablancas/twitter): Twitter API client library for server-side meteor.
 * [tmeasday:publish-counts](https://atmospherejs.com/tmeasday/publish-counts): Publish the count of a cursor, in real time.
 * [alethes:pages](https://atmospherejs.com/alethes/pages): State-of-the-art, out of the box Meteor pagination.
 * [raix:eventddp](https://atmospherejs.com/raix/eventddp): A server and client event package, events via ddp.
