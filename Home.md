@@ -2,7 +2,7 @@
 CGSpace Mass Tweeter is a tool to mass-tweet [CGSpace](https://cgspace.cgiar.org/) entries to twitter, while providing the status of each entry as being tweeted or not.
 
 ## System Overview
-[![System Overview](images/system_overview.png)](images/system_overview.png)
+[[images/system_overview.png|alt=System-Overview]]
 *Fig. 1: High-level System Overview*
 
 1. A twitter user signs up on the system through OAuth.
