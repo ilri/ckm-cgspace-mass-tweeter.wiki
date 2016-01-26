@@ -1,4 +1,3 @@
-# Development
 This section of the wiki provides instruction on how to setup your system for development using the Meteor platform.
 
 ## Setup
