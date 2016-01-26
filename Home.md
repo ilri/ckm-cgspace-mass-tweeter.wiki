@@ -20,7 +20,7 @@ The application is built using [Meteor: The JavaScript App Platform](https://www
 
 To know more about the development process, the structure of the app please see the [Development Sections](Development).
 
-## How to user
+## How to use the System
 The system is primarily intended for use by CGIAR Social Media engagement personnel as part of a temporary solution to the CGSpace items visibility issue in relation to the [Altmetric](http://www.altmetric.com/) service.
 
 The following are the steps in using the system.
