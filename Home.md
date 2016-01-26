@@ -104,6 +104,6 @@ Once an item is tweeted the system will keep track of who tweeted the item and w
 [[images/tweeted_items.png|alt=Tweeted Items]]
 
 1. Search for already tweeted items in the list.
-2. Click on the information icon `i` to view who tweeted the item and when.
+2. Click on the information icon `i`, this will pop-out a modal window to list who tweeted the item and when.
 
 [[images/tweet_info.png|alt=Tweet Info]]
